@@ -1,7 +1,9 @@
 import { Eye, Target } from "lucide-react"
 import { Reveal } from "../components/Reveal"
+import { useI18n } from "../i18n"
 
 export function VisionMission() {
+  const { copy } = useI18n()
   return (
     <section id="vision" className="bg-forest text-cream">
       <div className="mx-auto grid max-w-[1440px] lg:grid-cols-2">
@@ -10,10 +12,10 @@ export function VisionMission() {
             <p className="eyebrow text-gold">
               <span>03</span>
               <span className="mx-3 text-gold/60">/</span>
-              Purpose
+              {copy.vision.kicker}
             </p>
-            <h2 className="display mt-5 text-[clamp(2.7rem,5vw,4.5rem)]">Our Vision & Mission</h2>
-            <p className="mt-6 font-serif text-3xl italic text-leaf">Growing Together for a Better Tomorrow.</p>
+            <h2 className="display mt-5 text-[clamp(2.7rem,5vw,4.5rem)]">{copy.vision.title}</h2>
+            <p className="mt-6 font-serif text-3xl italic text-leaf">{copy.vision.tagline}</p>
           </Reveal>
 
           <div className="mt-14 space-y-12">
@@ -24,11 +26,8 @@ export function VisionMission() {
                 </span>
                 <div>
                   <span className="mb-4 block h-px w-14 bg-gold" />
-                  <h3 className="font-display text-3xl">Our Vision</h3>
-                  <p className="mt-3 max-w-md leading-relaxed text-cream/80">
-                    To be a globally trusted Indian exporter of agricultural products, known for quality, integrity and
-                    sustainable growth.
-                  </p>
+                  <h3 className="font-display text-3xl">{copy.vision.visionTitle}</h3>
+                  <p className="mt-3 max-w-md leading-relaxed text-cream/80">{copy.vision.vision}</p>
                 </div>
               </article>
             </Reveal>
@@ -39,11 +38,8 @@ export function VisionMission() {
                 </span>
                 <div>
                   <span className="mb-4 block h-px w-14 bg-gold" />
-                  <h3 className="font-display text-3xl">Our Mission</h3>
-                  <p className="mt-3 max-w-md leading-relaxed text-cream/80">
-                    To connect Indian farmers with international markets by delivering high-quality agricultural products,
-                    promoting sustainable farming and building long-term partnerships.
-                  </p>
+                  <h3 className="font-display text-3xl">{copy.vision.missionTitle}</h3>
+                  <p className="mt-3 max-w-md leading-relaxed text-cream/80">{copy.vision.mission}</p>
                 </div>
               </article>
             </Reveal>

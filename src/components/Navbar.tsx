@@ -3,8 +3,10 @@ import { Menu, X } from "lucide-react"
 import { useEffect, useState } from "react"
 import { Link, useLocation } from "react-router-dom"
 import { navLinks, sectionDots } from "../data/site"
+import { useI18n } from "../i18n"
 import { Logo } from "./Mark"
 import { MagneticButton } from "./MagneticButton"
+import { SiteControls } from "./SiteControls"
 
 export function Navbar() {
   const { pathname, hash } = useLocation()
@@ -66,9 +68,18 @@ export function Navbar() {
     }
   }, [pathname, hash])
 
+  const { copy } = useI18n()
   const onHero = pathname === "/" && !scrolled && !open
   const tone = onHero ? "light" : "dark"
   const navActive = active === "about" ? "home" : active
+  const labels: Record<string, string> = {
+    home: copy.nav.home,
+    products: copy.nav.products,
+    vision: copy.nav.vision,
+    "why-us": copy.nav.why,
+    global: copy.nav.global,
+    contact: copy.nav.contact,
+  }
 
   return (
     <>
@@ -90,14 +101,15 @@ export function Navbar() {
                 data-active={pathname === "/" ? navActive === link.id : link.id === "contact" && pathname === "/contact"}
                 className={`nav-link text-[12px] tracking-[0.08em] ${onHero ? "text-white/90" : "text-ink"}`}
               >
-                {link.label}
+                {labels[link.id]}
               </Link>
             ))}
           </nav>
 
-          <div className="flex items-center gap-3">
-            <MagneticButton to="/contact" variant="gold" className="hidden sm:inline-flex">
-              Get a Quote
+          <div className="flex items-center gap-2 sm:gap-3">
+            <SiteControls light={onHero} />
+            <MagneticButton to="/contact" variant="gold" className="hidden lg:inline-flex">
+              {copy.nav.quote}
             </MagneticButton>
             <button
               type="button"
@@ -106,7 +118,7 @@ export function Navbar() {
               aria-controls="mobile-menu"
               onClick={() => setOpen((value) => !value)}
             >
-              <span className="sr-only">{open ? "Close menu" : "Open menu"}</span>
+              <span className="sr-only">{open ? copy.nav.close : copy.nav.open}</span>
               {open ? <X /> : <Menu />}
             </button>
           </div>
@@ -118,7 +130,7 @@ export function Navbar() {
           <div className="flex h-[4.75rem] items-center justify-between px-5">
             <Logo tone="light" />
             <button type="button" className="inline-flex h-11 w-11 items-center justify-center" onClick={() => setOpen(false)}>
-              <span className="sr-only">Close menu</span>
+              <span className="sr-only">{copy.nav.close}</span>
               <X />
             </button>
           </div>
@@ -130,11 +142,11 @@ export function Navbar() {
                 className="border-b border-white/10 py-4 font-display text-4xl"
                 onClick={() => setOpen(false)}
               >
-                {link.label}
+                {labels[link.id]}
               </Link>
             ))}
             <MagneticButton to="/contact" variant="gold" className="mt-8 w-fit" onClick={() => setOpen(false)}>
-              Get a Quote
+              {copy.nav.quote}
             </MagneticButton>
           </nav>
         </div>

@@ -1,14 +1,17 @@
 import { Link } from "react-router-dom"
 import { Seo } from "../components/Seo"
 import { products } from "../data/products"
+import { localizeProduct, useI18n } from "../i18n"
 import { pageUrl } from "../data/site"
 
 export default function ProductsPage() {
+  const { copy } = useI18n()
+  const catalogue = products.map((product) => localizeProduct(product, copy))
   return (
     <>
       <Seo
-        title="Our Products | AIM Universal LLP"
-        description="Turmeric fingers, groundnuts, onion powder and sesame seeds from AIM Universal LLP, prepared for international buyers."
+        title={`${copy.products.pageTitle} | AIM Universal LLP`}
+        description={copy.products.pageBody}
         path="/products"
         jsonLd={{
           "@context": "https://schema.org",
@@ -20,15 +23,13 @@ export default function ProductsPage() {
       />
       <section className="bg-cream">
         <div className="mx-auto max-w-[1440px] px-6 pb-8 pt-16 md:px-10 md:pt-24">
-          <p className="eyebrow text-natural">The collection</p>
-          <h1 className="display mt-4 max-w-3xl text-[clamp(3rem,6vw,5.4rem)]">Our Products</h1>
-          <p className="mt-6 max-w-xl text-lg leading-relaxed text-muted">
-            Premium Indian agricultural products for global markets. Specifications are confirmed with each enquiry.
-          </p>
+          <p className="eyebrow text-natural">{copy.product.kicker}</p>
+          <h1 className="display mt-4 max-w-3xl text-[clamp(3rem,6vw,5.4rem)]">{copy.products.pageTitle}</h1>
+          <p className="mt-6 max-w-xl text-lg leading-relaxed text-muted">{copy.products.pageBody}</p>
         </div>
 
         <div className="mx-auto max-w-[1440px] px-6 pb-24 md:px-10">
-          {products.map((product, index) => (
+          {catalogue.map((product, index) => (
             <article
               key={product.slug}
               className="grid items-center gap-8 border-t border-forest/10 py-12 lg:grid-cols-12 lg:gap-14 lg:py-16"
@@ -57,7 +58,7 @@ export default function ProductsPage() {
                   to={`/products/${product.slug}`}
                   className="mt-8 inline-flex text-[11px] uppercase tracking-[0.18em] text-forest"
                 >
-                  Learn more
+                  {copy.products.learn}
                 </Link>
               </div>
             </article>

@@ -1,10 +1,12 @@
 import { useEffect, useRef, useState } from "react"
 import { Globe3D } from "../components/Globe3D"
 import { Reveal } from "../components/Reveal"
+import { useI18n } from "../i18n"
 
 export function GlobalPresence() {
   const root = useRef<HTMLElement>(null)
   const [visible, setVisible] = useState(false)
+  const { copy } = useI18n()
 
   useEffect(() => {
     const node = root.current
@@ -26,20 +28,12 @@ export function GlobalPresence() {
           <p className="eyebrow text-gold">
             <span>05</span>
             <span className="mx-3 text-gold/60">/</span>
-            Reach
+            {copy.global.kicker}
           </p>
-          <h2 className="display mt-5 text-[clamp(2.6rem,4.6vw,4.3rem)]">
-            Connecting Indian Agriculture to Global Markets.
-          </h2>
-          <p className="mt-6 max-w-lg text-lg leading-relaxed text-cream/75">
-            Bringing India’s agricultural excellence closer to international markets through trusted business
-            relationships and quality-focused sourcing.
-          </p>
-          <p className="mt-6 max-w-lg text-sm leading-relaxed text-cream/50">
-            The globe is an illustration of trade, with India marked as the origin. It does not show offices, routes we
-            have shipped, or destinations. Those are discussed directly with each buyer.
-          </p>
-          <p className="mt-8 font-serif text-3xl italic text-gold">Origin · India</p>
+          <h2 className="display mt-5 text-[clamp(2.6rem,4.6vw,4.3rem)]">{copy.global.title}</h2>
+          <p className="mt-6 max-w-lg text-lg leading-relaxed text-cream/75">{copy.global.body}</p>
+          <p className="mt-6 max-w-lg text-sm leading-relaxed text-cream/50">{copy.global.note}</p>
+          <p className="mt-8 font-serif text-3xl italic text-gold">{copy.global.origin}</p>
         </Reveal>
         <div className="relative h-[420px] md:h-[560px]">
           {visible ? <Globe3D /> : <div className="h-full w-full" />}

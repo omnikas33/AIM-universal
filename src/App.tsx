@@ -7,8 +7,10 @@ import { LenisDriver } from "./components/LenisDriver"
 import { Preloader } from "./components/Preloader"
 import { ScrollEffects } from "./components/ScrollEffects"
 import { ScrollProgress } from "./components/ScrollProgress"
+import { I18nProvider } from "./i18n"
 import { RootLayout } from "./layouts/RootLayout"
 import Home from "./pages/Home"
+import { ThemeProvider } from "./theme"
 
 const ProductsPage = lazy(() => import("./pages/ProductsPage"))
 const ProductPage = lazy(() => import("./pages/ProductPage"))
@@ -25,6 +27,8 @@ export default function App() {
 
   return (
     <BrowserRouter>
+      <I18nProvider>
+      <ThemeProvider>
       <ReactLenis
         root
         options={{
@@ -51,6 +55,8 @@ export default function App() {
           </Route>
         </Routes>
       </ReactLenis>
+      </ThemeProvider>
+      </I18nProvider>
     </BrowserRouter>
   )
 }

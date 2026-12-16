@@ -1,5 +1,6 @@
 import { Seo } from "../components/Seo"
 import { PHONE_DISPLAY, PHONE_TEL, SITE_NAME } from "../data/site"
+import { useI18n } from "../i18n"
 
 type Kind = "privacy" | "terms"
 
@@ -53,7 +54,7 @@ const copy: Record<Kind, { title: string; description: string; path: string; sec
       {
         heading: "Product information",
         body: [
-          "Descriptions introduce the crops we discuss with buyers. Numeric specifications — moisture, purity, curcumin, mesh, weights, shelf life — are marked as unconfirmed until the business publishes them.",
+          "Descriptions introduce the crops. Where a product sheet has been supplied, its figures are published on that product page. Turmeric numbers are still open. A shipment is governed by the specification agreed in writing, not by this website alone.",
           "Photographs illustrate the commodities and agricultural landscapes. They are not a record of a particular lot.",
           "Phrases such as 100% Natural, Superior Quality and Global Standards describe brand values. They are not third-party certifications.",
         ],
@@ -77,6 +78,7 @@ const copy: Record<Kind, { title: string; description: string; path: string; sec
 }
 
 export default function LegalPage({ kind }: { kind: Kind }) {
+  const { copy: ui } = useI18n()
   const page = copy[kind]
   return (
     <>
@@ -85,6 +87,7 @@ export default function LegalPage({ kind }: { kind: Kind }) {
         <div className="mx-auto max-w-3xl px-6 py-16 md:px-10 md:py-24">
           <p className="eyebrow text-natural">{SITE_NAME}</p>
           <h1 className="display mt-4 text-5xl md:text-6xl">{kind === "privacy" ? "Privacy Policy" : "Terms & Conditions"}</h1>
+          <p className="mt-6 text-sm text-muted">{ui.legal.notice}</p>
           <div className="mt-12 space-y-10">
             {page.sections.map((section) => (
               <section key={section.heading}>

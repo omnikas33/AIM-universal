@@ -3,6 +3,19 @@ export type SpecRow = {
   value: string
 }
 
+export type Variety = {
+  id: string
+  name: string
+  summary: string
+  specs: SpecRow[]
+}
+
+export type Comparison = {
+  feature: string
+  hulled: string
+  natural: string
+}
+
 export type Product = {
   slug: string
   name: string
@@ -15,6 +28,9 @@ export type Product = {
   secondaryAlt?: string
   specs: SpecRow[]
   packaging: string
+  confirmed: boolean
+  varieties?: Variety[]
+  comparison?: Comparison[]
 }
 
 export const products: Product[] = [
@@ -23,13 +39,8 @@ export const products: Product[] = [
     name: "Turmeric Finger",
     short: "High curcumin content, vibrant natural colour and excellent quality.",
     overview:
-      "Turmeric finger is the dried rhizome, offered whole for buyers who want the spice before it is milled. Colour and curcumin are real buying points for this crop. The percentage, moisture and grade for a lot are confirmed in writing with the enquiry — they are not published here yet.",
-    points: [
-      "Whole dried turmeric fingers",
-      "Indian origin",
-      "Vibrant natural colour, confirmed per lot",
-      "Curcumin content stated with the lot specification",
-    ],
+      "Turmeric finger is the dried rhizome, offered whole for buyers who want the spice before it is milled. Colour and curcumin are real buying points for this crop. A numeric specification for curcumin, moisture and grade has not been supplied yet, so those lines stay open.",
+    points: ["Whole dried turmeric fingers", "Indian origin", "Vibrant natural colour", "Curcumin stated with the lot, once supplied"],
     image: "/images/turmeric.webp",
     alt: "A large drying pile of yellow turmeric fingers",
     secondaryImage: "/images/turmeric-hand.webp",
@@ -43,86 +54,129 @@ export const products: Product[] = [
       { label: "Colour grade", value: "To be confirmed" },
       { label: "Shelf life", value: "To be confirmed" },
     ],
-    packaging:
-      "Bag type, weight and labelling are agreed for each order. A standard packing sheet will be added when the business supplies it.",
+    packaging: "Bag type, weight and labelling are agreed for each order. A packing sheet has not been supplied for turmeric yet.",
+    confirmed: false,
   },
   {
     slug: "groundnuts",
-    name: "Groundnuts",
-    short: "Bold, healthy and clean groundnuts sourced from India.",
+    name: "Raw Peanuts",
+    short: "Premium quality Indian peanuts, without shell, for global markets.",
     overview:
-      "Groundnuts sourced in India for buyers who want a bold, clean lot. The photograph shows nuts in the shell. Whether an offer is in shell or as kernel, and the count or size, is confirmed with the enquiry.",
+      "Bold runner peanuts, supplied without the shell. The sheet lists counts of 40/50 and 60/70 per ounce, moisture of 5% maximum, aflatoxin below 10 PPB, and a 9 month shelf life. Packing on the sheet is a 50 kg jute bag. FSSAI is the certification named on that sheet.",
     points: [
-      "Sourced from India",
-      "Bold, clean groundnuts",
-      "In-shell or kernel form confirmed per enquiry",
-      "Grade details shared with the lot",
+      "Bold runner variety",
+      "Without shell",
+      "Counts 40/50 and 60/70",
+      "Aflatoxin below 10 PPB",
+      "FSSAI listed on the product sheet",
     ],
     image: "/images/groundnuts.webp",
-    alt: "A pile of groundnuts in their shells",
+    alt: "A wooden bowl of raw peanuts without shells",
     specs: [
-      { label: "Product", value: "Groundnuts (peanuts)" },
+      { label: "Variety", value: "Bold (Runner)" },
+      { label: "Product", value: "Raw peanut" },
+      { label: "Count per ounce", value: "40/50, 60/70" },
+      { label: "Form", value: "Without shell" },
+      { label: "Moisture", value: "≤ 5% max." },
+      { label: "Packaging", value: "Jute bag, 50 kg" },
+      { label: "Aflatoxin", value: "Below 10 PPB" },
+      { label: "Shelf life", value: "9 months" },
+      { label: "Certification", value: "FSSAI" },
       { label: "Origin", value: "India" },
-      { label: "Form", value: "To be confirmed — in shell or kernel" },
-      { label: "Count / size", value: "To be confirmed" },
-      { label: "Moisture", value: "To be confirmed" },
-      { label: "Foreign matter", value: "To be confirmed" },
-      { label: "Shelf life", value: "To be confirmed" },
     ],
-    packaging:
-      "Packing format and weights are discussed per shipment. Nothing is listed here until a packing sheet is provided.",
+    packaging: "Jute bag, 50 kg, as listed on the product sheet.",
+    confirmed: true,
   },
   {
     slug: "onion-powder",
-    name: "Onion Powder",
-    short: "Pure and natural onion powder for global culinary requirements.",
+    name: "White Onion Powder",
+    short: "Dehydrated white onion powder for global culinary use.",
     overview:
-      "Onion powder for culinary and food-industry use. The photograph shows the onion crop, not a milled sample. Mesh, colour and aroma are confirmed on the specification for each enquiry.",
-    points: [
-      "Milled onion, for culinary use",
-      "Indian origin",
-      "Suitable for buyers supplying food manufacture and trade",
-      "Powder specification confirmed per lot",
-    ],
+      "White onion powder from dehydrated onion. The product sheet lists a white colour, mesh from 40 to 80, moisture of 5% maximum, and A grade. Ingredients are given as 100% onion. The standard pack on the sheet is a 25 kg PP bag.",
+    points: ["100% onion", "White colour", "Mesh 40–80 available", "Dehydrated powder", "A grade on the product sheet"],
     image: "/images/onion.webp",
-    alt: "A close view of whole yellow onions, the crop behind onion powder",
+    alt: "A wooden bowl of white onion powder with white onions behind it",
     specs: [
-      { label: "Product form", value: "Onion powder" },
-      { label: "Origin", value: "India" },
-      { label: "Mesh / particle size", value: "To be confirmed" },
-      { label: "Moisture", value: "To be confirmed" },
-      { label: "Colour", value: "To be confirmed" },
-      { label: "Purity", value: "To be confirmed" },
-      { label: "Shelf life", value: "To be confirmed" },
+      { label: "Product", value: "100% pure onion powder" },
+      { label: "Colour", value: "White" },
+      { label: "Mesh size", value: "40–80 available" },
+      { label: "Processing", value: "Dehydrated" },
+      { label: "Packaging", value: "25 kg PP bag" },
+      { label: "Form", value: "Powder" },
+      { label: "Moisture", value: "5% max." },
+      { label: "Ingredients", value: "100% onion" },
+      { label: "Quality grade", value: "A grade" },
     ],
-    packaging:
-      "Liner, bag weight and labelling are agreed with the buyer. Standard weights are not published until they are supplied by the business.",
+    packaging: "25 kg PP bag, as listed on the product sheet.",
+    confirmed: true,
   },
   {
     slug: "sesame-seeds",
     name: "Sesame Seeds",
-    short: "A nutrient-rich agricultural product, with quality-focused sourcing.",
+    short: "Hulled and natural white sesame, cleaned and graded for export.",
     overview:
-      "Sesame seeds for buyers who want a clean, consistent agricultural lot. Natural or hulled form, and the rest of the grade, are confirmed per enquiry rather than assumed from this page.",
+      "Two white sesame varieties. Hulled seed has the outer husk removed, for a bright white colour and a mild taste suited to tahini, bakery and confectionery. Natural seed keeps the husk, with a creamy colour and a stronger nutty taste for oil extraction, bakery and food processing. Both are listed at 25 kg or 50 kg PP bags, with a shelf life of 12 months from packing.",
     points: [
-      "Sesame seeds of Indian origin",
-      "Nutrient-rich agricultural crop",
-      "Natural or hulled form confirmed per enquiry",
-      "Cleanliness and grade agreed in the lot specification",
+      "Hulled white and natural white",
+      "Purity from 99.5%",
+      "Oil content around 48–52%",
+      "Seed size about 2–3 mm",
+      "25 kg or 50 kg PP bags",
     ],
     image: "/images/sesame.webp",
-    alt: "Pale sesame seeds filling a wooden spoon",
-    specs: [
-      { label: "Product", value: "Sesame seeds" },
-      { label: "Origin", value: "India" },
-      { label: "Form", value: "To be confirmed — natural or hulled" },
-      { label: "Purity", value: "To be confirmed" },
-      { label: "Moisture", value: "To be confirmed" },
-      { label: "Admixture", value: "To be confirmed" },
-      { label: "Shelf life", value: "To be confirmed" },
+    alt: "A wooden bowl heaped with creamy white sesame seeds",
+    secondaryImage: "/images/sesame-hulled.webp",
+    secondaryAlt: "Bright white hulled sesame seeds in a wooden bowl",
+    specs: [],
+    varieties: [
+      {
+        id: "hulled",
+        name: "Hulled white sesame",
+        summary: "Outer husk removed. Bright white, smooth, and mild.",
+        specs: [
+          { label: "Colour", value: "Bright white" },
+          { label: "Type", value: "Mechanically hulled" },
+          { label: "Purity", value: "≥ 99.95%" },
+          { label: "Moisture", value: "≤ 5.0%" },
+          { label: "Foreign matter", value: "≤ 0.05%" },
+          { label: "Broken seeds", value: "≤ 1.0%" },
+          { label: "Oil content", value: "48–52%" },
+          { label: "Taste", value: "Mild, delicate nutty aroma" },
+          { label: "Seed size", value: "Approx. 2–3 mm" },
+          { label: "Ideal for", value: "Tahini, bakery, confectionery" },
+          { label: "Shelf life", value: "12 months from packing" },
+          { label: "Packing", value: "25 kg / 50 kg PP bags, or as required" },
+        ],
+      },
+      {
+        id: "natural",
+        name: "Natural white sesame",
+        summary: "Husk intact. Creamy white, crunchy, and richer in flavour.",
+        specs: [
+          { label: "Colour", value: "Creamy white" },
+          { label: "Type", value: "Unhulled / natural" },
+          { label: "Purity", value: "≥ 99.5%" },
+          { label: "Moisture", value: "≤ 6.0%" },
+          { label: "Foreign matter", value: "≤ 0.05%" },
+          { label: "Broken seeds", value: "≤ 1.0%" },
+          { label: "Oil content", value: "48–50%" },
+          { label: "Taste", value: "Rich, stronger nutty aroma" },
+          { label: "Seed size", value: "Approx. 2–3 mm" },
+          { label: "Ideal for", value: "Oil extraction, bakery, food processing" },
+          { label: "Shelf life", value: "12 months from packing" },
+          { label: "Packing", value: "25 kg / 50 kg PP bags, or as required" },
+        ],
+      },
     ],
-    packaging:
-      "Packing is confirmed against each enquiry. Weights and bag types will be listed here once they are provided.",
+    comparison: [
+      { feature: "Colour", hulled: "Bright white", natural: "Creamy white" },
+      { feature: "Texture", hulled: "Soft and smooth", natural: "Crunchy" },
+      { feature: "Taste", hulled: "Mild, delicate nutty aroma", natural: "Richer, stronger nutty aroma" },
+      { feature: "Outer skin", hulled: "Removed", natural: "Retained" },
+      { feature: "Ideal for", hulled: "Tahini, bakery, confectionery", natural: "Oil extraction, bakery, food processing" },
+    ],
+    packaging: "25 kg or 50 kg PP bags, or as required.",
+    confirmed: true,
   },
 ]
 

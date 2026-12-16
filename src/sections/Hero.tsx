@@ -3,9 +3,11 @@ import { useEffect, useRef } from "react"
 import { fadeUp, stagger } from "../animations/motionVariants"
 import { LeafGlyph } from "../components/Mark"
 import { MagneticButton } from "../components/MagneticButton"
+import { useI18n } from "../i18n"
 
 export function Hero() {
   const reduce = useReducedMotion()
+  const { copy } = useI18n()
   const media = useRef<HTMLDivElement>(null)
 
   useEffect(() => {
@@ -47,12 +49,12 @@ export function Hero() {
       <div className="relative z-10 mx-auto flex min-h-[100svh] max-w-[1440px] flex-col justify-end px-6 pb-16 pt-32 md:px-10 lg:pb-24">
         <motion.div initial={reduce ? false : "hidden"} animate="show" variants={stagger} className="max-w-5xl">
           <motion.p variants={fadeUp} className="eyebrow text-gold">
-            Indian agricultural export
+            {copy.hero.eyebrow}
           </motion.p>
           <motion.h1 variants={fadeUp} className="hero-title mt-6">
-            <span className="block">From Indian Farms</span>
+            <span className="block">{copy.hero.line1}</span>
             <span className="block">
-              to <em className="gold-italic">the World.</em>
+              {copy.hero.to} <em className="gold-italic">{copy.hero.world}</em>
             </span>
           </motion.h1>
           <motion.span
@@ -63,25 +65,25 @@ export function Hero() {
             transition={{ duration: 1.1, delay: 0.55, ease: [0.22, 1, 0.36, 1] }}
           />
           <motion.p variants={fadeUp} className="mt-6 font-serif text-2xl italic text-cream md:text-[2rem]">
-            Pure by Nature. Trusted by the World.
+            {copy.hero.sub}
           </motion.p>
           <motion.p variants={fadeUp} className="mt-4 max-w-xl text-base leading-relaxed text-white/80 md:text-lg">
-            Bringing the best of Indian agricultural produce to global markets with quality, consistency and trust.
+            {copy.hero.body}
           </motion.p>
           <motion.div variants={fadeUp} className="mt-8 flex flex-wrap gap-3">
             <MagneticButton to="/#products" variant="gold">
-              Explore Our Products
+              {copy.hero.explore}
             </MagneticButton>
             <MagneticButton to="/contact#quote" variant="ghost">
-              Get a Quote
+              {copy.hero.quote}
             </MagneticButton>
           </motion.div>
         </motion.div>
 
         <div className="mt-12 flex items-end justify-between md:mt-16">
-          <p className="text-[11px] uppercase tracking-[0.28em] text-white/70">Quality · Consistency · Trust</p>
+          <p className="text-[11px] uppercase tracking-[0.28em] text-white/70">{copy.hero.trust}</p>
           <a href="#about" className="hidden flex-col items-center gap-3 text-[11px] uppercase tracking-[0.24em] text-white/80 md:flex">
-            Scroll
+            {copy.hero.scroll}
             <span className="relative block h-14 w-px bg-white/25">
               <span className="scroll-dot absolute left-1/2 h-3 w-px -translate-x-1/2 bg-gold" />
             </span>

@@ -41,8 +41,10 @@ VITE_FORM_ENDPOINT=https://formspree.io/f/your-id
 
 Redeploy after changing it. The site shows a received message only when that endpoint returns a successful response.
 
-The published phone number is `+91 9146932999`. An official email address is intentionally left as “to be confirmed” until the business provides one. Product specifications that were not supplied — moisture, purity, curcumin percentage, mesh, packing weights, shelf life — are marked **To be confirmed** and should be edited in `src/data/products.ts` when they exist.
+The published phone number is `+91 9146932999`. An official email address is intentionally left as “to be confirmed” until the business provides one. White onion powder, raw peanuts and both sesame varieties use the figures from the supplied product sheets. Turmeric numbers that were not on a sheet stay **To be confirmed** in `src/data/products.ts`.
 
 ## Photographs
 
-Field photographs are from Pexels and Unsplash. Turmeric and sesame photographs are from Wikimedia Commons (CC0). The groundnut photograph is from Wikimedia Commons under [CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Roasted_Peanuts_with_shell.jpg). They illustrate the crops and landscapes. They are not photographs of a specific AIM Universal shipment.
+Field photographs are from Pexels and Unsplash. Turmeric photographs are from Wikimedia Commons (CC0). White onion powder, raw peanut and sesame photographs are taken from AIM Universal LLP product sheets. They illustrate the commodities. They are not photographs of a specific shipment.
+
+The site can be read in English, Hindi, Arabic and Spanish. The language and day/night controls sit in the header and are remembered in the browser. Arabic switches the page direction.

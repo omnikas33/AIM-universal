@@ -5,6 +5,7 @@ import { Footer } from "../components/Footer"
 import { Mark, WhatsAppIcon } from "../components/Mark"
 import { Navbar } from "../components/Navbar"
 import { PHONE_TEL, whatsappLink } from "../data/site"
+import { useI18n } from "../i18n"
 
 function ScrollToHash() {
   const { pathname, hash } = useLocation()
@@ -42,6 +43,7 @@ function RouteFallback() {
 
 export function RootLayout() {
   const { pathname } = useLocation()
+  const { copy } = useI18n()
 
   return (
     <>
@@ -58,7 +60,7 @@ export function RootLayout() {
       <Footer />
       <div className="fixed inset-x-0 bottom-0 z-40 grid grid-cols-2 border-t border-white/10 bg-forest/95 text-cream backdrop-blur md:hidden">
         <a href={`tel:${PHONE_TEL}`} className="py-3.5 text-center text-[11px] uppercase tracking-[0.18em]">
-          Call
+          {copy.footer.call}
         </a>
         <a
           href={whatsappLink()}
@@ -67,7 +69,7 @@ export function RootLayout() {
           className="inline-flex items-center justify-center gap-2 py-3.5 text-[11px] uppercase tracking-[0.18em] text-gold"
         >
           <WhatsAppIcon className="h-4 w-4" />
-          WhatsApp
+          {copy.footer.whatsapp}
         </a>
       </div>
       <div className="h-14 md:hidden" />

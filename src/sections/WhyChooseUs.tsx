@@ -1,10 +1,11 @@
 import { Handshake, Layers, MessagesSquare, Sprout, Trees, Wheat } from "lucide-react"
-import { whyItems } from "../data/site"
 import { Reveal } from "../components/Reveal"
+import { useI18n } from "../i18n"
 
 const icons = [Sprout, Wheat, Layers, Handshake, MessagesSquare, Trees]
 
 export function WhyChooseUs() {
+  const { copy } = useI18n()
   return (
     <section id="why-us" className="bg-cream text-ink">
       <div className="mx-auto max-w-[1440px] px-6 py-24 md:px-10 lg:py-32">
@@ -13,21 +14,18 @@ export function WhyChooseUs() {
             <p className="eyebrow text-natural">
               <span className="text-gold-deep">04</span>
               <span className="mx-3 text-gold/80">/</span>
-              Partnership
+              {copy.why.kicker}
             </p>
-            <h2 className="display mt-5 text-[clamp(2.7rem,5vw,4.6rem)]">Why Global Buyers Choose Us</h2>
+            <h2 className="display mt-5 text-[clamp(2.7rem,5vw,4.6rem)]">{copy.why.title}</h2>
           </Reveal>
           <Reveal className="lg:col-span-5" delay={0.08}>
-            <p className="max-w-md text-lg leading-relaxed text-muted">
-              Six ways of working. No awards, years, or certificates are claimed here — only the standard we hold the
-              conversation to.
-            </p>
+            <p className="max-w-md text-lg leading-relaxed text-muted">{copy.why.intro}</p>
           </Reveal>
         </div>
 
         <div className="mt-16 grid gap-10 lg:grid-cols-12">
           <ul className="grid gap-px bg-forest/10 sm:grid-cols-2 lg:col-span-8">
-            {whyItems.map((item, index) => {
+            {copy.why.items.map((item, index) => {
               const Icon = icons[index]
               return (
                 <li key={item.title} className="group bg-cream p-7 transition duration-300 hover:bg-forest hover:text-cream md:p-8">

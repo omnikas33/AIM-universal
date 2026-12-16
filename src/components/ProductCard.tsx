@@ -3,9 +3,12 @@ import type { MouseEvent } from "react"
 import { Link } from "react-router-dom"
 import type { Product } from "../data/products"
 import { useMediaQuery } from "../hooks/useMediaQuery"
+import { useI18n, useLocalizedProduct } from "../i18n"
 
 export function ProductCard({ product, index }: { product: Product; index: number }) {
   const canTilt = useMediaQuery("(hover: hover) and (pointer: fine)")
+  const { copy } = useI18n()
+  const item = useLocalizedProduct(product)
   const label = String(index + 1).padStart(2, "0")
 
   const onMove = (event: MouseEvent<HTMLElement>) => {
@@ -28,10 +31,10 @@ export function ProductCard({ product, index }: { product: Product; index: numbe
       onMouseLeave={onLeave}
     >
       <Link to={`/products/${product.slug}`} className="flex h-full flex-col">
-        <div className="relative aspect-[3/4] overflow-hidden bg-cream-deep">
+        <div className="relative aspect-[4/3] overflow-hidden bg-cream-deep">
           <img
-            src={product.image}
-            alt={product.alt}
+            src={item.image}
+            alt={item.alt}
             className="h-full w-full object-cover transition duration-700 group-hover:scale-[1.06]"
             loading="lazy"
           />
@@ -41,10 +44,10 @@ export function ProductCard({ product, index }: { product: Product; index: numbe
           </span>
         </div>
         <div className="flex flex-1 flex-col border border-t-0 border-forest/10 px-6 py-6">
-          <h3 className="font-display text-[2rem] leading-none text-forest">{product.name}</h3>
-          <p className="mt-4 text-sm leading-relaxed text-muted">{product.short}</p>
+          <h3 className="font-display text-[2rem] leading-none text-forest">{item.name}</h3>
+          <p className="mt-4 text-sm leading-relaxed text-muted">{item.short}</p>
           <span className="mt-6 inline-flex items-center gap-2 text-[11px] uppercase tracking-[0.18em] text-forest">
-            Learn more
+            {copy.products.learn}
             <ArrowUpRight className="h-4 w-4 transition group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
           </span>
         </div>

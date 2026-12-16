@@ -1,16 +1,17 @@
 import { Gem, Globe2, Leaf } from "lucide-react"
-import { values } from "../data/site"
+import { useI18n } from "../i18n"
 
 const icons = [Leaf, Gem, Globe2]
 
 export function QualitySection() {
+  const { copy } = useI18n()
   return (
     <section className="border-y border-forest/10 bg-white text-ink" aria-labelledby="values-heading">
       <h2 id="values-heading" className="sr-only">
-        Brand values
+        {copy.values.title}
       </h2>
       <div className="mx-auto grid max-w-[1440px] md:grid-cols-3">
-        {values.map((value, index) => {
+        {copy.values.items.map((value, index) => {
           const Icon = icons[index]
           return (
             <article
@@ -26,8 +27,7 @@ export function QualitySection() {
         })}
       </div>
       <p className="mx-auto max-w-[1440px] px-8 pb-10 text-xs leading-relaxed text-muted md:px-10">
-        100% Natural, Superior Quality and Global Standards are brand values. They are not third-party certifications or
-        verified product claims.
+        {copy.values.note}
       </p>
     </section>
   )
