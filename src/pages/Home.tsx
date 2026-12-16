@@ -9,7 +9,7 @@ import { VisionMission } from "../sections/VisionMission"
 import { WhyChooseUs } from "../sections/WhyChooseUs"
 
 const description =
-  "Discover premium Indian agricultural products from AIM Universal LLP. Explore turmeric fingers, groundnuts, onion powder and sesame seeds."
+  "Discover premium Indian agricultural products from AIM Universal LLP. Explore turmeric fingers, raw peanuts, white onion powder, hulled white sesame and natural white sesame."
 
 export default function Home() {
   return (

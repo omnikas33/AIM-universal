@@ -80,14 +80,6 @@ export function localizeProduct(product: Product, copy: Copy): Product {
     packaging: text.packaging ?? product.packaging,
     alt: text.alt ?? product.alt,
     secondaryAlt: text.secondaryAlt ?? product.secondaryAlt,
-    varieties: product.varieties?.map((variety) => {
-      const extra = text.varieties?.[variety.id]
-      return {
-        ...variety,
-        name: extra?.name ?? variety.name,
-        summary: extra?.summary ?? variety.summary,
-      }
-    }),
   }
 }
 

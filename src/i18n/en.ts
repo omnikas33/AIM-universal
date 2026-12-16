@@ -51,7 +51,7 @@ export const en = {
     learn: "Learn more",
     pageTitle: "Our Products",
     pageBody:
-      "White onion powder, raw peanuts without shell, white sesame and turmeric fingers. Figures below are taken from the product sheets supplied for this site.",
+      "White onion powder, raw peanuts without shell, hulled white sesame, natural white sesame and turmeric fingers. Figures below are taken from the product sheets supplied for this site.",
   },
   vision: {
     kicker: "Purpose",
@@ -141,7 +141,7 @@ export const en = {
     whatsapp: "WhatsApp",
     rights: "All rights reserved.",
     photos:
-      "Field photographs via Pexels and Unsplash. Turmeric photographs: Wikimedia Commons (CC0). White onion powder, raw peanut and sesame photographs are taken from AIM Universal LLP product sheets. They illustrate the commodities. They are not a record of one shipment.",
+      "Field photographs via Pexels and Unsplash. Product photographs via Wikimedia Commons, cropped and saved as WebP: dried turmeric fingers, Sivaranjani (CC BY-SA 3.0); turmeric rhizomes, Maina Tudu (CC BY-SA 4.0); raw peanuts, HaJunkiyada (CC BY-SA 4.0); onion powder, John Phelan (CC BY-SA 3.0); white sesame, Sanjay ach (CC BY-SA 3.0); sesame in a sack, Nana Pearls (CC0). They illustrate the commodities. They are not a record of one shipment.",
   },
   contact: {
     kicker: "Contact",
@@ -193,9 +193,9 @@ export const en = {
     photoNote: "Photographs illustrate the commodity. The figures beside them come from the product sheet. A shipment is still confirmed in writing.",
     specs: "Product specifications",
     fromSheet: "From the product sheet",
-    pending: "To be confirmed",
+    pending: "Lot sheet on request",
     pendingNote:
-      "A numeric specification has not been supplied for turmeric yet. These lines stay open on purpose. This sheet is not a contract.",
+      "Curcumin, moisture and foreign matter are stated with the lot. A single numeric turmeric sheet has not been issued for this page. This page is not a contract.",
     sheetNote: "Figures are copied from the AIM Universal LLP product sheet. They describe that grade, not every future lot. This page is not a contract.",
     packaging: "Packaging",
     enquiry: "Export enquiry",
@@ -228,7 +228,6 @@ export const en = {
       packaging?: string
       alt?: string
       secondaryAlt?: string
-      varieties?: Record<string, { name?: string; summary?: string }>
     }
   >,
 }

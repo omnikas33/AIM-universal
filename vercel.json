@@ -1,3 +1,6 @@
 {
+  "redirects": [
+    { "source": "/products/sesame-seeds", "destination": "/products/sesame-natural", "permanent": true }
+  ],
   "rewrites": [{ "source": "/(.*)", "destination": "/index.html" }]
 }

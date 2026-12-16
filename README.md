@@ -41,10 +41,10 @@ VITE_FORM_ENDPOINT=https://formspree.io/f/your-id
 
 Redeploy after changing it. The site shows a received message only when that endpoint returns a successful response.
 
-The published phone number is `+91 9146932999`. An official email address is intentionally left as “to be confirmed” until the business provides one. White onion powder, raw peanuts and both sesame varieties use the figures from the supplied product sheets. Turmeric numbers that were not on a sheet stay **To be confirmed** in `src/data/products.ts`.
+The published phone number is `+91 9146932999`. An official email address is intentionally left as “to be confirmed” until the business provides one. White onion powder, raw peanuts and both sesame varieties use the figures from the supplied product sheets. Hulled white sesame and natural white sesame are separate pages. Turmeric curcumin, moisture and foreign matter stay “Stated with the lot” in `src/data/products.ts` until a numeric sheet is supplied. The old `/products/sesame-seeds` address redirects to natural white sesame.
 
 ## Photographs
 
-Field photographs are from Pexels and Unsplash. Turmeric photographs are from Wikimedia Commons (CC0). White onion powder, raw peanut and sesame photographs are taken from AIM Universal LLP product sheets. They illustrate the commodities. They are not photographs of a specific shipment.
+Field photographs are from Pexels and Unsplash. Product photographs are from Wikimedia Commons, cropped and saved as WebP: dried turmeric fingers, Sivaranjani (CC BY-SA 3.0); turmeric rhizomes, Maina Tudu (CC BY-SA 4.0); raw peanuts, HaJunkiyada (CC BY-SA 4.0); onion powder, John Phelan (CC BY-SA 3.0); white sesame, Sanjay ach (CC BY-SA 3.0); sesame in a sack, Nana Pearls (CC0). They illustrate the commodities. They are not photographs of a specific shipment.
 
 The site can be read in English, Hindi, Arabic and Spanish. The language and day/night controls sit in the header and are remembered in the browser. Arabic switches the page direction.

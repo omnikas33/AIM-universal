@@ -1,7 +1,7 @@
 import { useReducedMotion } from "framer-motion"
 import { ReactLenis } from "lenis/react"
 import { lazy, useEffect } from "react"
-import { BrowserRouter, Route, Routes } from "react-router-dom"
+import { BrowserRouter, Navigate, Route, Routes } from "react-router-dom"
 import { CustomCursor } from "./components/CustomCursor"
 import { LenisDriver } from "./components/LenisDriver"
 import { Preloader } from "./components/Preloader"
@@ -47,6 +47,7 @@ export default function App() {
           <Route element={<RootLayout />}>
             <Route index element={<Home />} />
             <Route path="products" element={<ProductsPage />} />
+            <Route path="products/sesame-seeds" element={<Navigate to="/products/sesame-natural" replace />} />
             <Route path="products/:slug" element={<ProductPage />} />
             <Route path="contact" element={<ContactPage />} />
             <Route path="privacy" element={<LegalPage kind="privacy" />} />
