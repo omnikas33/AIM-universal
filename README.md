@@ -41,7 +41,7 @@ VITE_FORM_ENDPOINT=https://formspree.io/f/your-id
 
 Redeploy after changing it. The site shows a received message only when that endpoint returns a successful response.
 
-The published phone number is `+91 9146932999`. An official email address is intentionally left as “to be confirmed” until the business provides one. White onion powder, raw peanuts and both sesame varieties use the figures from the supplied product sheets. Hulled white sesame and natural white sesame are separate pages. Turmeric curcumin, moisture and foreign matter stay “Stated with the lot” in `src/data/products.ts` until a numeric sheet is supplied. The old `/products/sesame-seeds` address redirects to natural white sesame.
+The published phone number is `+91 9146932999`. An official email address is intentionally left as “to be confirmed” until the business provides one. White onion powder, raw peanuts and both sesame varieties use the figures from the supplied product sheets. Hulled white sesame and natural white sesame are separate pages. Turmeric uses the Salem sheet: curcumin 3–4%, moisture 10% max., A grade, double polish, 50 kg jute bag. The old `/products/sesame-seeds` address redirects to natural white sesame.
 
 ## Photographs
 
