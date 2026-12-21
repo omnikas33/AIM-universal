@@ -141,7 +141,7 @@ export const en = {
     whatsapp: "WhatsApp",
     rights: "All rights reserved.",
     photos:
-      "Field photographs via Pexels and Unsplash. Product photographs via Wikimedia Commons, cropped and saved as WebP: dried turmeric fingers, Sivaranjani (CC BY-SA 3.0); turmeric rhizomes, Maina Tudu (CC BY-SA 4.0); raw peanuts, HaJunkiyada (CC BY-SA 4.0); onion powder, John Phelan (CC BY-SA 3.0); white sesame, Sanjay ach (CC BY-SA 3.0); sesame in a sack, Nana Pearls (CC0). They illustrate the commodities. They are not a record of one shipment.",
+      "Field photographs via Pexels and Unsplash. Turmeric photographs: Wikimedia Commons (CC0). White onion powder and raw peanut photographs were supplied for this site. Sesame photographs via Wikimedia Commons: white sesame, Sanjay ach (CC BY-SA 3.0); sesame in a sack, Nana Pearls (CC0). They illustrate the commodities. They are not a record of one shipment.",
   },
   contact: {
     kicker: "Contact",

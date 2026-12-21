@@ -27,9 +27,9 @@ export const products: Product[] = [
       "Dried turmeric fingers, Salem variety. The product sheet lists curcumin at 3–4%, finger form, moisture of 10% maximum, A grade, double polish, and a dried processing state. Packing is a 50 kg jute bag.",
     points: ["Salem variety", "Curcumin 3–4%", "A grade, double polish", "50 kg jute bag"],
     image: "/images/turmeric.webp",
-    alt: "A close pile of dried turmeric fingers",
-    secondaryImage: "/images/turmeric-colour.webp",
-    secondaryAlt: "Broken turmeric fingers showing a deep golden interior",
+    alt: "A large drying pile of yellow turmeric fingers",
+    secondaryImage: "/images/turmeric-hand.webp",
+    secondaryAlt: "A hand holding dried turmeric fingers above a drying yard",
     specs: [
       { label: "Variety", value: "Salem" },
       { label: "Curcumin Content", value: "3–4%" },
@@ -57,7 +57,7 @@ export const products: Product[] = [
       "FSSAI listed on the product sheet",
     ],
     image: "/images/groundnuts.webp",
-    alt: "Raw peanut kernels without shells on a dark surface",
+    alt: "A pile of raw peanut kernels without shells",
     specs: [
       { label: "Variety", value: "Bold (Runner)" },
       { label: "Product", value: "Raw Peanut" },
@@ -81,7 +81,7 @@ export const products: Product[] = [
       "White onion powder from dehydrated onion. The product sheet lists a white colour, mesh from 40 to 80, moisture of 5% maximum, and A grade. Ingredients are given as 100% onion. The standard pack on the sheet is a 25 kg PP bag.",
     points: ["100% onion", "White colour", "Mesh 40–80 available", "Dehydrated powder", "A grade on the product sheet"],
     image: "/images/onion.webp",
-    alt: "A mound of pale white onion powder",
+    alt: "A wooden bowl of white onion powder with white onions beside it",
     specs: [
       { label: "Product", value: "100% Pure Onion Powder" },
       { label: "Colour", value: "White" },

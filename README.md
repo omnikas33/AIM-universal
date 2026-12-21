@@ -45,6 +45,6 @@ The published phone number is `+91 9146932999`. An official email address is int
 
 ## Photographs
 
-Field photographs are from Pexels and Unsplash. Product photographs are from Wikimedia Commons, cropped and saved as WebP: dried turmeric fingers, Sivaranjani (CC BY-SA 3.0); turmeric rhizomes, Maina Tudu (CC BY-SA 4.0); raw peanuts, HaJunkiyada (CC BY-SA 4.0); onion powder, John Phelan (CC BY-SA 3.0); white sesame, Sanjay ach (CC BY-SA 3.0); sesame in a sack, Nana Pearls (CC0). They illustrate the commodities. They are not photographs of a specific shipment.
+Field photographs are from Pexels and Unsplash. Turmeric photographs are from Wikimedia Commons (CC0). White onion powder and raw peanut photographs were supplied for this site. Sesame photographs are from Wikimedia Commons: white sesame, Sanjay ach (CC BY-SA 3.0); sesame in a sack, Nana Pearls (CC0). They illustrate the commodities. They are not photographs of a specific shipment.
 
 The site can be read in English, Hindi, Arabic and Spanish. The language and day/night controls sit in the header and are remembered in the browser. Arabic switches the page direction.

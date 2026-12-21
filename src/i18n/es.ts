@@ -110,7 +110,7 @@ export const es: Partial<Copy> = {
     call: "Llamar",
     whatsapp: "WhatsApp",
     rights: "Todos los derechos reservados.",
-    photos: "Paisajes de Pexels y Unsplash. Fotos de producto vía Wikimedia Commons, recortadas y guardadas en WebP: cúrcuma seca, Sivaranjani (CC BY-SA 3.0); rizomas, Maina Tudu (CC BY-SA 4.0); cacahuete crudo, HaJunkiyada (CC BY-SA 4.0); polvo de cebolla, John Phelan (CC BY-SA 3.0); sésamo blanco, Sanjay ach (CC BY-SA 3.0); sésamo en saco, Nana Pearls (CC0). Ilustran el producto y no son el registro de un embarque.",
+    photos: "Paisajes de Pexels y Unsplash. Cúrcuma: Wikimedia Commons (CC0). El polvo de cebolla blanca y el cacahuete crudo son fotografías aportadas para este sitio. Sésamo vía Wikimedia Commons: sésamo blanco, Sanjay ach (CC BY-SA 3.0); sésamo en saco, Nana Pearls (CC0). Ilustran el producto y no son el registro de un embarque.",
   },
   contact: {
     kicker: "Contacto",
@@ -301,8 +301,8 @@ export const es: Partial<Copy> = {
       overview: "Dedos de cúrcuma secos, variedad Salem. La ficha indica curcumina del 3–4%, forma de dedo, humedad máxima del 10%, grado A, doble pulido y estado seco. El envase es un saco de yute de 50 kg.",
       points: ["Variedad Salem", "Curcumina 3–4%", "Grado A, doble pulido", "Saco de yute de 50 kg"],
       packaging: "Saco de yute de 50 kg.",
-      alt: "Un montón cercano de dedos de cúrcuma secos",
-      secondaryAlt: "Dedos de cúrcuma partidos, con un interior dorado intenso",
+      alt: "Un gran secado de dedos de cúrcuma amarillos",
+      secondaryAlt: "Una mano con dedos de cúrcuma secos sobre un secadero",
     },
     groundnuts: {
       name: "Cacahuete crudo",
@@ -310,7 +310,7 @@ export const es: Partial<Copy> = {
       overview: "Cacahuete runner bold, sin cáscara. La ficha indica conteos 40/50 y 60/70 por onza, humedad máxima del 5%, aflatoxina por debajo de 10 PPB y 9 meses de vida útil. El envase es un saco de yute de 50 kg. La certificación nombrada es FSSAI.",
       points: ["Variedad bold runner", "Sin cáscara", "Conteos 40/50 y 60/70", "Aflatoxina bajo 10 PPB", "FSSAI en la ficha"],
       packaging: "Saco de yute de 50 kg, según la ficha.",
-      alt: "Granos de cacahuete crudo sin cáscara sobre una superficie oscura",
+      alt: "Un montón de cacahuetes crudos sin cáscara",
     },
     "onion-powder": {
       name: "Polvo de cebolla blanca",
@@ -318,7 +318,7 @@ export const es: Partial<Copy> = {
       overview: "Polvo de cebolla blanca deshidratada. La ficha indica color blanco, malla de 40 a 80, humedad máxima del 5% y grado A. El ingrediente es 100% cebolla. El envase estándar es un saco PP de 25 kg.",
       points: ["100% cebolla", "Color blanco", "Malla 40–80", "Polvo deshidratado", "Grado A en la ficha"],
       packaging: "Saco PP de 25 kg, según la ficha.",
-      alt: "Un montón de polvo de cebolla blanca pálido",
+      alt: "Un cuenco de madera con polvo de cebolla blanca y cebollas blancas",
     },
     "sesame-hulled": {
       name: "Sésamo blanco pelado",
