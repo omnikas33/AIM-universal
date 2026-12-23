@@ -3,7 +3,7 @@ import { ContactForm } from "../components/ContactForm"
 import { Seo } from "../components/Seo"
 import { WhatsAppIcon } from "../components/Mark"
 import { products } from "../data/products"
-import { PHONE_DISPLAY, PHONE_TEL, whatsappLink } from "../data/site"
+import { EMAIL, EMAIL_HREF, PHONE_DISPLAY, PHONE_TEL, whatsappLink } from "../data/site"
 import { localizeProduct, useI18n } from "../i18n"
 
 export default function ContactPage() {
@@ -54,7 +54,11 @@ export default function ContactPage() {
               </div>
               <div>
                 <dt className="eyebrow text-[0.65rem] text-gold-deep">{copy.contact.email}</dt>
-                <dd className="mt-2 text-muted">{copy.contact.emailNote}</dd>
+                <dd className="mt-2">
+                  <a href={EMAIL_HREF} className="break-all text-forest">
+                    {EMAIL}
+                  </a>
+                </dd>
               </div>
             </dl>
           </div>

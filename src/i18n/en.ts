@@ -134,14 +134,13 @@ export const en = {
     navigate: "Navigate",
     contact: "Contact",
     about: "About Us",
-    email: "Email — to be confirmed",
+    email: "Aimuniversal.exports@gmail.com",
     privacy: "Privacy Policy",
     terms: "Terms & Conditions",
     call: "Call",
     whatsapp: "WhatsApp",
     rights: "All rights reserved.",
-    photos:
-      "Field photographs via Pexels and Unsplash. Turmeric photographs: Wikimedia Commons (CC0). White onion powder and raw peanut photographs were supplied for this site. Sesame photographs via Wikimedia Commons: white sesame, Sanjay ach (CC BY-SA 3.0); sesame in a sack, Nana Pearls (CC0). They illustrate the commodities. They are not a record of one shipment.",
+    webDev: "For website development, contact",
   },
   contact: {
     kicker: "Contact",
@@ -152,10 +151,10 @@ export const en = {
     message: "Message",
     website: "Website",
     email: "Email",
-    emailNote: "Official email to be confirmed",
+    emailNote: "Aimuniversal.exports@gmail.com",
     seoTitle: "Contact AIM Universal LLP",
     seoDescription:
-      "Speak with AIM Universal LLP about turmeric fingers, raw peanuts, white onion powder and sesame seeds. Call or WhatsApp +91 9146932999.",
+      "Speak with AIM Universal LLP about turmeric fingers, raw peanuts, white onion powder and sesame seeds. Call or WhatsApp +91 9146932999, or email Aimuniversal.exports@gmail.com.",
   },
   form: {
     kicker: "Enquiry",
@@ -180,7 +179,7 @@ export const en = {
     sent: "Your enquiry was received. We will reply using the details you shared.",
     opened:
       "WhatsApp should now be open with your enquiry. Press send there to reach AIM Universal LLP. The form on this page has not submitted an email.",
-    error: "The form could not be delivered. Please call or message us on WhatsApp.",
+    error: "The form could not be delivered. Please call, message us on WhatsApp, or email us.",
     errName: "Please enter your name.",
     errEmail: "Please enter a valid email address.",
     errPhone: "Please enter a phone number.",

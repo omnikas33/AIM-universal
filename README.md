@@ -41,10 +41,6 @@ VITE_FORM_ENDPOINT=https://formspree.io/f/your-id
 
 Redeploy after changing it. The site shows a received message only when that endpoint returns a successful response.
 
-The published phone number is `+91 9146932999`. An official email address is intentionally left as “to be confirmed” until the business provides one. White onion powder, raw peanuts and both sesame varieties use the figures from the supplied product sheets. Hulled white sesame and natural white sesame are separate pages. Turmeric uses the Salem sheet: curcumin 3–4%, moisture 10% max., A grade, double polish, 50 kg jute bag. The old `/products/sesame-seeds` address redirects to natural white sesame.
-
-## Photographs
-
-Field photographs are from Pexels and Unsplash. Turmeric photographs are from Wikimedia Commons (CC0). White onion powder and raw peanut photographs were supplied for this site. Sesame photographs are from Wikimedia Commons: white sesame, Sanjay ach (CC BY-SA 3.0); sesame in a sack, Nana Pearls (CC0). They illustrate the commodities. They are not photographs of a specific shipment.
+The published phone number is `+91 9146932999`. The published email is `Aimuniversal.exports@gmail.com`. White onion powder, raw peanuts and both sesame varieties use the figures from the supplied product sheets. Hulled white sesame and natural white sesame are separate pages. Turmeric uses the Salem sheet: curcumin 3–4%, moisture 10% max., A grade, double polish, 50 kg jute bag. The old `/products/sesame-seeds` address redirects to natural white sesame.
 
 The site can be read in English, Hindi, Arabic and Spanish. The language and day/night controls sit in the header and are remembered in the browser. Arabic switches the page direction.

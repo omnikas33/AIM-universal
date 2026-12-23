@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react"
 import type { ChangeEvent, FormEvent, ReactNode } from "react"
 import { products } from "../data/products"
-import { PHONE_DISPLAY, whatsappLink } from "../data/site"
+import { EMAIL, PHONE_DISPLAY, whatsappLink } from "../data/site"
 import { localizeProduct, useI18n } from "../i18n"
 
 type Status = "idle" | "sending" | "sent" | "whatsapp" | "error"
@@ -195,7 +195,7 @@ export function ContactForm({ initialProduct = "" }: { initialProduct?: string }
       ) : null}
       {status === "error" ? (
         <p className="mt-4 text-sm text-[#8c3a2f]" role="alert">
-          {copy.form.error} {PHONE_DISPLAY}
+          {copy.form.error} {PHONE_DISPLAY}. {EMAIL}
         </p>
       ) : null}
     </form>

@@ -2,6 +2,10 @@ export const SITE_URL = "https://theaimuniversal.com"
 export const PHONE_DISPLAY = "+91 9146932999"
 export const PHONE_TEL = "+919146932999"
 export const WHATSAPP_NUMBER = "919146932999"
+export const EMAIL = "Aimuniversal.exports@gmail.com"
+export const EMAIL_HREF = `mailto:${EMAIL}`
+export const WEB_DEV_PHONE = "7447744333"
+export const WEB_DEV_TEL = "+917447744333"
 export const SITE_NAME = "AIM Universal LLP"
 
 export const DEFAULT_ENQUIRY =

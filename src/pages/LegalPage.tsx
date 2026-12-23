@@ -1,5 +1,5 @@
 import { Seo } from "../components/Seo"
-import { PHONE_DISPLAY, PHONE_TEL, SITE_NAME } from "../data/site"
+import { EMAIL, PHONE_DISPLAY, PHONE_TEL, SITE_NAME } from "../data/site"
 import { useI18n } from "../i18n"
 
 type Kind = "privacy" | "terms"
@@ -20,7 +20,7 @@ const copy: Record<Kind, { title: string; description: string; path: string; sec
       {
         heading: "The enquiry form",
         body: [
-          "Until an email service is connected, the form opens WhatsApp with your message so you can send it yourself. In that case the website does not store the form.",
+          `Until a form service is connected, the form opens WhatsApp with your message so you can send it yourself. In that case the website does not store the form. You can also write to ${EMAIL}.`,
           "If a form endpoint is later configured, the details you submit are sent to that service so the business can reply. Do not include information you are not willing to share with a supplier.",
         ],
       },
@@ -34,7 +34,7 @@ const copy: Record<Kind, { title: string; description: string; path: string; sec
       {
         heading: "Asking us to delete an enquiry",
         body: [
-          `To ask about an enquiry you have already sent, call ${PHONE_DISPLAY}. A registered email address will be added here when the business provides one.`,
+          `To ask about an enquiry you have already sent, call ${PHONE_DISPLAY} or email ${EMAIL}.`,
         ],
       },
     ],
@@ -54,7 +54,7 @@ const copy: Record<Kind, { title: string; description: string; path: string; sec
       {
         heading: "Product information",
         body: [
-          "Descriptions introduce the crops. Where a product sheet has been supplied, its figures are published on that product page. Turmeric numbers are still open. A shipment is governed by the specification agreed in writing, not by this website alone.",
+          "Descriptions introduce the crops. Where a product sheet has been supplied, its figures are published on that product page. A shipment is governed by the specification agreed in writing, not by this website alone.",
           "Photographs illustrate the commodities and agricultural landscapes. They are not a record of a particular lot.",
           "Phrases such as 100% Natural, Superior Quality and Global Standards describe brand values. They are not third-party certifications.",
         ],
@@ -62,8 +62,8 @@ const copy: Record<Kind, { title: string; description: string; path: string; sec
       {
         heading: "Enquiries",
         body: [
-          "Sending an enquiry, by form, phone or WhatsApp, is not an order and not an acceptance of an offer.",
-          `The published phone number is ${PHONE_DISPLAY}.`,
+          "Sending an enquiry, by form, phone, WhatsApp or email, is not an order and not an acceptance of an offer.",
+          `The published phone number is ${PHONE_DISPLAY}. The published email is ${EMAIL}.`,
         ],
       },
       {

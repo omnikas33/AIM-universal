@@ -1,6 +1,6 @@
 import { Phone } from "lucide-react"
 import { Link } from "react-router-dom"
-import { PHONE_DISPLAY, PHONE_TEL, whatsappLink } from "../data/site"
+import { EMAIL, EMAIL_HREF, PHONE_DISPLAY, PHONE_TEL, WEB_DEV_PHONE, WEB_DEV_TEL, whatsappLink } from "../data/site"
 import { useI18n } from "../i18n"
 import { Logo, WhatsAppIcon } from "./Mark"
 
@@ -77,7 +77,11 @@ export function Footer() {
                 theaimuniversal.com
               </a>
             </li>
-            <li>{copy.footer.email}</li>
+            <li>
+              <a href={EMAIL_HREF} className="break-all transition hover:text-gold">
+                {EMAIL}
+              </a>
+            </li>
           </ul>
           <div className="mt-8 flex gap-6 text-xs uppercase tracking-[0.16em] text-cream/60">
             <Link to="/privacy" className="hover:text-gold">
@@ -95,7 +99,12 @@ export function Footer() {
           <p>
             © {new Date().getFullYear()} AIM Universal LLP. {copy.footer.rights}
           </p>
-          <p>{copy.footer.photos}</p>
+          <p>
+            {copy.footer.webDev}{" "}
+            <a href={`tel:${WEB_DEV_TEL}`} className="text-cream/70 transition hover:text-gold">
+              {WEB_DEV_PHONE}
+            </a>
+          </p>
         </div>
       </div>
     </footer>
